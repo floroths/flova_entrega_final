@@ -1,18 +1,18 @@
-@use '../utilities/variables' as v;
+@use '../utilities/variables';
 
 /* VARIABLE PARA TAMAÑO DE ICONOS */
 $icono-base: 120px;
 
 /* ESTILOS COMPARTIDOS DE TARJETAS */
 %tarjeta-base {
-    border-radius: v.$radio-componente;
+    border-radius: variables.$radio-componente;
 }
 
 /* TARJETAS DE PROYECTOS */
 .proyectos-grid article {
     @extend %tarjeta-base;
 
-    background-color: v.$color-fondo-tarjeta;
+    background-color: variables.$color-fondo-tarjeta;
     padding: 20px;
 }
 
@@ -39,14 +39,14 @@ $icono-base: 120px;
 }
 
 /* RESPONSIVE TABLET */
-@media (min-width: v.$tablet) {
+@media (min-width: variables.$tablet) {
     .icono-servicio {
         width: $icono-base + 20px;
     }
 }
 
 /* RESPONSIVE DESKTOP */
-@media (min-width: v.$desktop) {
+@media (min-width: variables.$desktop) {
     .icono-servicio {
         width: $icono-base + 40px;
     }

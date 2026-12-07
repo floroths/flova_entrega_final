@@ -1,4 +1,0 @@
-/* FUNCIÓN PARA CALCULAR ANCHOS DE COLUMNAS */
-@function calc-width($cols) {
-    @return calc(100% / $cols);
-}

@@ -1,33 +1,35 @@
-@use '../utilities/variables' as v;
+@use '../utilities/variables';
 
 /* MODALES FLOVA */
 .contenido-modal-flova {
-    background-color: v.$color-crema;
-    border-radius: v.$radio-componente;
+    background-color: variables.$color-crema;
+    border-radius: variables.$radio-componente;
 }
 
 .titulo-modal-flova {
-    color: v.$color-oscuro;
+    color: variables.$color-oscuro;
 }
 
 .cuerpo-modal-flova {
+
     p,
     a {
-        color: v.$color-oscuro;
+        color: variables.$color-oscuro;
     }
 
     a {
+
         &:hover,
         &:active {
-            color: v.$color-oscuro;
+            color: variables.$color-oscuro;
         }
     }
 }
 
 .encabezado-modal-flova {
-    border-bottom: 1px solid v.$color-secundario;
+    border-bottom: 1px solid variables.$color-secundario;
 }
 
 .pie-modal-flova {
-    border-top: 1px solid v.$color-secundario;
+    border-top: 1px solid variables.$color-secundario;
 }

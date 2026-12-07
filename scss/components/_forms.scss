@@ -1,51 +1,51 @@
-@use '../utilities/variables' as v;
-@use '../utilities/mixins' as m;
+@use '../utilities/variables';
+@use '../utilities/mixins';
 
 /* FORMULARIO DE CONTACTO */
 .formulario-contacto {
-    background-color: v.$color-secundario;
+    background-color: variables.$color-secundario;
 
     h2 {
-        color: v.$color-oscuro;
+        color: variables.$color-oscuro;
     }
 
-    > p {
-        color: v.$color-oscuro;
+    >p {
+        color: variables.$color-oscuro;
     }
 
     form {
-        @include m.columna(v.$espaciado-mediano);
+        @include mixins.columna(variables.$espaciado-mediano);
 
         p {
-            @include m.columna(v.$espaciado-pequeno);
+            @include mixins.columna(variables.$espaciado-pequeno);
         }
     }
 
     label {
-        color: v.$color-oscuro;
+        color: variables.$color-oscuro;
         font-weight: 600;
     }
 
     input,
     textarea {
         width: 100%;
-        padding: v.$espaciado-base + 2px;
-        border: 1px solid v.$color-oscuro;
-        border-radius: v.$radio-componente;
-        background-color: v.$color-blanco;
-        color: v.$color-oscuro;
+        padding: variables.$espaciado-base + 2px;
+        border: 1px solid variables.$color-oscuro;
+        border-radius: variables.$radio-componente;
+        background-color: variables.$color-blanco;
+        color: variables.$color-oscuro;
         font-family: inherit;
         font-size: 1rem;
 
         &::placeholder {
-            color: v.$color-texto-nosotras;
+            color: variables.$color-texto-nosotras;
             opacity: 1;
         }
     }
 }
 
 /* RESPONSIVE DESKTOP GRANDE */
-@media (min-width: v.$desktop-grande) {
+@media (min-width: variables.$desktop-grande) {
     .formulario-contacto {
         form {
             display: grid;

@@ -1,10 +1,10 @@
-@use '../utilities/variables' as v;
-@use '../utilities/mixins' as m;
+@use '../utilities/variables';
+@use '../utilities/mixins';
 
 /* SECCIONES */
 section {
-    border-radius: v.$radio-seccion;
-    background-color: v.$color-fondo-seccion;
+    border-radius: variables.$radio-seccion;
+    background-color: variables.$color-fondo-seccion;
     margin: 16px;
     padding: 20px;
 }
@@ -23,7 +23,7 @@ article {
 }
 
 /* RESPONSIVE TABLET */
-@media (min-width: v.$tablet) {
+@media (min-width: variables.$tablet) {
     section {
         margin: 24px;
         padding: 24px;
@@ -31,7 +31,7 @@ article {
 }
 
 /* RESPONSIVE DESKTOP */
-@media (min-width: v.$desktop) {
+@media (min-width: variables.$desktop) {
     section {
         margin: 32px;
         padding: 32px;
@@ -40,68 +40,68 @@ article {
 
 /* PRESENTACIÓN DE PROYECTOS */
 .presentacion-proyectos {
-    background-color: v.$color-secundario;
+    background-color: variables.$color-secundario;
     padding: 32px;
 
     h1 {
-        color: v.$color-oscuro;
+        color: variables.$color-oscuro;
     }
 
     p,
     h3,
     figcaption {
-        color: v.$color-oscuro;
+        color: variables.$color-oscuro;
     }
 }
 
 /* NOSOTRAS */
 .nosotras {
-    @include m.columna(20px);
+    @include mixins.columna(20px);
     align-items: center;
-    background-color: v.$color-crema;
+    background-color: variables.$color-crema;
 
     h1 {
-        color: v.$color-oscuro;
+        color: variables.$color-oscuro;
     }
 
     p {
-        color: v.$color-texto-nosotras;
+        color: variables.$color-texto-nosotras;
     }
 }
 
 /* PRESENTACIÓN DEL EQUIPO */
 .presentacion-equipo {
-    background-color: v.$color-crema;
-    border-radius: v.$radio-componente;
+    background-color: variables.$color-crema;
+    border-radius: variables.$radio-componente;
 
     h2 {
-        color: v.$color-oscuro;
+        color: variables.$color-oscuro;
     }
 
     p {
-        color: v.$color-oscuro;
+        color: variables.$color-oscuro;
     }
 
     a {
-        color: v.$color-oscuro;
+        color: variables.$color-oscuro;
 
         &:hover,
         &:active {
-            color: v.$color-oscuro;
+            color: variables.$color-oscuro;
         }
     }
 }
 
 /* PREGUNTAS FRECUENTES */
 .preguntas-frecuentes {
-    background-color: v.$color-crema;
-    border-radius: v.$radio-componente;
+    background-color: variables.$color-crema;
+    border-radius: variables.$radio-componente;
 
     h2 {
-        color: v.$color-oscuro;
+        color: variables.$color-oscuro;
     }
 
-    > p {
-        color: v.$color-oscuro;
+    >p {
+        color: variables.$color-oscuro;
     }
 }

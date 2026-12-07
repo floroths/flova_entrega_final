@@ -1,6 +1,6 @@
-@use '../utilities/variables' as v;
+@use '../utilities/variables';
 
 /* HEADER */
 header {
-    background-color: v.$color-blanco;
+    background-color: variables.$color-blanco;
 }

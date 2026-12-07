@@ -1,4 +1,4 @@
-@use '../utilities/variables' as v;
+@use '../utilities/variables';
 
 /* RESET UNIVERSAL */
 * {
@@ -9,8 +9,8 @@
 
 /* BODY */
 body {
-    font-family: v.$fuente-principal;
-    background-color: v.$color-oscuro;
+    font-family: variables.$fuente-principal;
+    background-color: variables.$color-oscuro;
     line-height: 1.6;
 }
 
@@ -18,16 +18,16 @@ body {
 a {
     font-weight: 600;
     text-decoration: underline;
-    color: v.$color-enlace;
+    color: variables.$color-enlace;
     transition: color 0.3s ease,
-                background-color 0.3s ease;
+        background-color 0.3s ease;
 
     &:hover {
-        color: v.$color-secundario;
+        color: variables.$color-secundario;
     }
 
     &:active {
-        color: v.$color-blanco;
+        color: variables.$color-blanco;
     }
 }
 

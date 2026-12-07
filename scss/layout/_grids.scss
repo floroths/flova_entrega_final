@@ -1,5 +1,4 @@
-@use '../utilities/variables' as v;
-@use '../utilities/functions' as f;
+@use '../utilities/variables';
 
 /* MIXIN PARA GRILLAS RESPONSIVAS */
 @mixin grilla($columnas: 1, $gap: 20px) {
@@ -38,7 +37,7 @@
 /* PROYECTOS */
 .proyectos-grid {
     @include grilla(1);
-    width: f.calc-width(1);
+    width: 100%;
 }
 
 /* NUESTRA FORMA DE TRABAJAR */
@@ -47,7 +46,7 @@
 }
 
 /* RESPONSIVE TABLET */
-@media (min-width: v.$tablet) {
+@media (min-width: variables.$tablet) {
     .inicio {
         grid-template-columns: repeat(2, 1fr);
         grid-template-areas:
@@ -64,7 +63,7 @@
 }
 
 /* RESPONSIVE DESKTOP */
-@media (min-width: v.$desktop) {
+@media (min-width: variables.$desktop) {
     .inicio {
         grid-template-columns: repeat(2, 1fr);
         grid-template-areas:

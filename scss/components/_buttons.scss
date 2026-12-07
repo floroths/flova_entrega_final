@@ -1,19 +1,19 @@
-@use '../utilities/variables' as v;
-@use '../utilities/mixins' as m;
+@use '../utilities/variables';
+@use '../utilities/mixins';
 
 /* ESTILOS COMPARTIDOS */
 %boton-base {
-    border-radius: v.$radio-componente;
+    border-radius: variables.$radio-componente;
 
     transition: background-color 0.3s ease,
-                color 0.3s ease,
-                transform 0.3s ease;
+        color 0.3s ease,
+        transform 0.3s ease;
 }
 
 /* BOTÓN DEL FORMULARIO */
 .formulario-contacto button {
     @extend %boton-base;
-    @include m.button-variant(v.$color-oscuro);
+    @include mixins.button-variant(variables.$color-oscuro);
 
     width: auto;
     align-self: flex-start;
@@ -22,8 +22,8 @@
     font-size: 1rem;
 
     &:hover {
-    background-color: v.$color-blanco;
-    color: v.$color-oscuro;
+        background-color: variables.$color-blanco;
+        color: variables.$color-oscuro;
     }
 
     &:active {
@@ -34,14 +34,14 @@
 /* BOTONES PERSONALIZADOS DE FLOVA */
 .btn-flova {
     @extend %boton-base;
-    @include m.button-variant(v.$color-secundario, v.$color-oscuro);
+    @include mixins.button-variant(variables.$color-secundario, variables.$color-oscuro);
 
-    border: 2px solid v.$color-secundario;
+    border: 2px solid variables.$color-secundario;
 
     &:hover {
-        background-color: v.$color-oscuro;
-        color: v.$color-blanco;
-        border-color: v.$color-oscuro;
+        background-color: variables.$color-oscuro;
+        color: variables.$color-blanco;
+        border-color: variables.$color-oscuro;
     }
 
     &:active {

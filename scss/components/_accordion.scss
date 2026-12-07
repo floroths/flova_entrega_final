@@ -1,4 +1,4 @@
-@use '../utilities/variables' as v;
+@use '../utilities/variables';
 
 /* ACORDEÓN FLOVA */
 .acordeon-flova {
@@ -9,42 +9,42 @@
     gap: 20px;
 
     .pregunta-flova {
-        background-color: v.$color-blanco;
+        background-color: variables.$color-blanco;
         border: none;
-        border-radius: v.$radio-componente;
+        border-radius: variables.$radio-componente;
         overflow: hidden;
     }
 
     .boton-acordeon-flova {
-        background-color: v.$color-blanco;
-        color: v.$color-oscuro;
+        background-color: variables.$color-blanco;
+        color: variables.$color-oscuro;
         font-weight: 600;
         font-size: 1rem;
         padding: 20px;
         border-radius: 0;
         transition: background-color 0.3s ease,
-                    color 0.3s ease;
+            color 0.3s ease;
 
         &:hover {
-            background-color: v.$color-secundario;
+            background-color: variables.$color-secundario;
         }
 
         &:not(.collapsed) {
-            background-color: v.$color-secundario;
-            color: v.$color-oscuro;
+            background-color: variables.$color-secundario;
+            color: variables.$color-oscuro;
         }
     }
 
     .respuesta-flova {
-        background-color: v.$color-blanco;
-        color: v.$color-oscuro;
+        background-color: variables.$color-blanco;
+        color: variables.$color-oscuro;
         padding: 20px;
         line-height: 1.6;
     }
 }
 
 /* RESPONSIVE DESKTOP */
-@media (min-width: v.$desktop) {
+@media (min-width: variables.$desktop) {
     .acordeon-flova {
         grid-template-columns: repeat(2, 1fr);
         align-items: start;

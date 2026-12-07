@@ -1,7 +1,7 @@
-@use 'variables' as v;
+@use 'variables';
 
 /* FLEXBOX EN COLUMNA */
-@mixin columna($gap: v.$espaciado-mediano) {
+@mixin columna($gap: variables.$espaciado-mediano) {
     display: flex;
     flex-direction: column;
     gap: $gap;
@@ -17,10 +17,8 @@
 }
 
 /* VARIANTES DE BOTONES */
-@mixin button-variant(
-    $bg-color: v.$color-oscuro,
-    $text-color: v.$color-blanco
-) {
+@mixin button-variant($bg-color: variables.$color-oscuro,
+    $text-color: variables.$color-blanco) {
     background-color: $bg-color;
     color: $text-color;
 }

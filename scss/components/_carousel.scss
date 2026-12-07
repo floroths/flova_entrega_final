@@ -1,4 +1,4 @@
-@use '../utilities/variables' as v;
+@use '../utilities/variables';
 
 /* CARRUSEL FLOVA */
 .carrusel-flova {
@@ -6,7 +6,7 @@
     max-width: 900px;
     margin: 0 auto;
     overflow: hidden;
-    border-radius: v.$radio-componente;
+    border-radius: variables.$radio-componente;
 
     .diapositiva-flova img {
         width: 100%;
@@ -18,19 +18,19 @@
         opacity: 1;
 
         transition: background-color 0.3s ease,
-                    opacity 0.3s ease;
+            opacity 0.3s ease;
 
         &:hover {
-            background-color: v.$color-carousel-hover;
+            background-color: variables.$color-carousel-hover;
         }
 
         &:active {
-            background-color: v.$color-carousel-active;
+            background-color: variables.$color-carousel-active;
         }
     }
 
     .flecha-flova {
-        background-color: v.$color-oscuro;
+        background-color: variables.$color-oscuro;
         border-radius: 50%;
         width: 40px;
         height: 40px;
@@ -38,27 +38,27 @@
     }
 
     .indicadores-flova button {
-        background-color: v.$color-blanco;
-        border: 2px solid v.$color-oscuro;
+        background-color: variables.$color-blanco;
+        border: 2px solid variables.$color-oscuro;
     }
 }
 
 /* RESPONSIVE TABLET */
-@media (min-width: v.$tablet) {
+@media (min-width: variables.$tablet) {
     .carrusel-flova .diapositiva-flova img {
         height: 350px;
     }
 }
 
 /* RESPONSIVE DESKTOP */
-@media (min-width: v.$desktop) {
+@media (min-width: variables.$desktop) {
     .carrusel-flova .diapositiva-flova img {
         height: 450px;
     }
 }
 
 /* RESPONSIVE DESKTOP GRANDE */
-@media (min-width: v.$desktop-grande) {
+@media (min-width: variables.$desktop-grande) {
     .carrusel-flova {
         max-width: 100%;
 

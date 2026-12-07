@@ -1,26 +1,26 @@
-@use '../utilities/variables' as v;
+@use '../utilities/variables';
 
 /* MENÚ FLOVA */
 .menu-flova {
-    background-color: v.$color-blanco;
+    background-color: variables.$color-blanco;
     padding: 20px;
 
     .enlace-menu-flova {
-        color: v.$color-oscuro;
+        color: variables.$color-oscuro;
         font-weight: 400;
         text-decoration: none;
         padding: 8px 12px;
         transition: color 0.3s ease,
-                    background-color 0.3s ease;
+            background-color 0.3s ease;
 
         &:hover {
-            color: v.$color-oscuro;
-            background-color: v.$color-secundario;
+            color: variables.$color-oscuro;
+            background-color: variables.$color-secundario;
         }
 
         &:active {
-            background-color: v.$color-oscuro;
-            color: v.$color-blanco;
+            background-color: variables.$color-oscuro;
+            color: variables.$color-blanco;
         }
     }
 }
@@ -40,21 +40,21 @@
 
 /* BOTÓN HAMBURGUESA */
 .hamburguesa-flova {
-    border: 1px solid v.$color-oscuro;
+    border: 1px solid variables.$color-oscuro;
     padding: 8px;
     transition: background-color 0.3s ease;
 
     &:hover {
-        background-color: v.$color-secundario;
+        background-color: variables.$color-secundario;
     }
 
     &:active {
-        background-color: v.$color-secundario;
+        background-color: variables.$color-secundario;
     }
 }
 
 /* RESPONSIVE DESKTOP */
-@media (min-width: v.$desktop) {
+@media (min-width: variables.$desktop) {
     .lista-menu-flova {
         gap: 20px;
     }

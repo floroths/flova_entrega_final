@@ -17,7 +17,7 @@ Proyecto integrador del curso de Desarrollo Web de Coderhouse.
 
 ## Estructura del proyecto
 
-- images/: imágenes y recursos gráficos.
+- assets/: imágenes y recursos gráficos.
 - pages/: páginas internas del sitio web.
 - scss/utilities/: variables, mixins y funciones.
 - scss/base/: estilos generales y tipografías.
