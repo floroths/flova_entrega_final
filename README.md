@@ -2,7 +2,7 @@
 
 Sitio web de un estudio creativo especializado en diseño gráfico, identidad visual, diseño web y comunicación digital.
 
-Proyecto final del curso de Desarrollo Web de Coderhouse.
+Proyecto final del curso de Desarrollo Web.
 
 ## Sitio web publicado
 
